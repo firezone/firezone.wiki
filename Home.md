@@ -1,1 +1,1 @@
-Welcome to the firezone wiki!
+Firezone docs are located at https://docs.firez.one.
